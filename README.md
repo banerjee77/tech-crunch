@@ -1,1 +1,1 @@
-# tech-crunch
+This repository is created to utilize HTML to create a test web page of Tech Crunch.
